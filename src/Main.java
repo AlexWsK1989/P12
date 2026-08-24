@@ -8,6 +8,8 @@ public class Main {
 
         System.out.println("Задача №1");
 
+        System.out.println("Задача №1");
+
 
         int[] arr = new int[]{1, 2, 3};
 
@@ -80,6 +82,10 @@ public class Main {
         System.out.println(Arrays.toString(arr));
     }
 }
+
+
+
+
 
 
 
