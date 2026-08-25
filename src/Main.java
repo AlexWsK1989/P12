@@ -29,7 +29,7 @@ public class Main {
             if (i == arr.length - 1) {
                 System.out.println(arr[i]);
             } else {
-                System.out.println(arr[i] + " ,");
+                System.out.print(arr[i] + " ,");
             }
         }
 System.out.println();
@@ -40,17 +40,17 @@ System.out.println();
             if (i == arr1.length - 1) {
                 System.out.println(arr1[i]);
             } else {
-                System.out.println(arr1[i] + ", ");
+                System.out.print(arr1[i] + ", ");
             }
         }
 System.out.println();
 
 
-        for (int i = 0; i < arr.length; i++) {
-    if (i == arr.length - 1) {
-        System.out.println(arr[i]);
+        for (int i = 0; i < shop.length; i++) {
+    if (i == shop.length - 1) {
+        System.out.println(shop[i]);
     } else {
-        System.out.print(arr[i] + ", ");
+        System.out.print(shop[i] + ", ");
     }
 }
 
